@@ -1,5 +1,5 @@
-// Advent of Code 2026: Day 1
-// Dusty Shed (Part 1)
+// Advent of Code 2026: Day 2
+// Fulminating Farmland (Part 1)
 
 #include "../../helper.cpp"
 
