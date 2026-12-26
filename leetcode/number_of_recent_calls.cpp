@@ -1,0 +1,21 @@
+// LeetCode: 933
+// Number of Recent Calls
+
+#include <queue>
+
+class RecentCounter {
+public:
+  std::queue<int> requests;
+
+  RecentCounter() {}
+
+  int ping(int t) {
+    requests.push(t);
+
+    while(!requests.empty() && requests.front() < t - 3000) {
+      requests.pop();
+    }
+
+    return requests.size();
+  }
+};
